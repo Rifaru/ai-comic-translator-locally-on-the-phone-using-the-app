@@ -1,0 +1,13 @@
+{
+  "model_path": "echarlaix/SmolVLM2-500M-Video-Instruct-openvino-8bit-woq",
+  "device": "GPU",
+  "quantization": "int4",
+  "ocr_prompt": "Extract every piece of visible text from this image. Preserve the original line breaks and formatting. Output only the extracted text, nothing else.",
+  "prompt_index": 0,
+  "auto_prompt": true,
+  "upscale_factor": 1.0,
+  "sharpen": false,
+  "enhance_contrast": false,
+  "cache_dir": "model_storage",
+  "notes": ""
+}
